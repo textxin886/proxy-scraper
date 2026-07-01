@@ -1,0 +1,15 @@
+{
+  "name": "proxy-scraper",
+  "version": "1.0.0",
+  "description": "多源免费代理IP采集器，支持高匿/普匿分类筛选",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js --all",
+    "scrape": "node src/index.js --all --no-verify",
+    "check": "node src/recheck.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "cheerio": "^1.0.0"
+  }
+}
